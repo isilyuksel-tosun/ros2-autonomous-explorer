@@ -1,5 +1,6 @@
 # ROS 2 Autonomous Explorer (`otonom_gezgin_py`)
 
+https://github.com/user-attachments/assets/12653973-c7a1-42e1-876f-bac0e97f6734
 
 **ROS 2 Humble** ve **Gazebo Classic 11** simülasyon ortamında **TurtleBot3 Burger** platformu üzerinde geliştirilmiş; harici bir harita veya önceden tanımlanmış rota olmadan bilinmeyen kapalı ortamlarda çarpmadan gezinti ve otonom alan keşfi gerçekleştiren modüler bir ROS 2 (`ament_python`) paketidir.
 
