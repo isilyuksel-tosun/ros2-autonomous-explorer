@@ -1,0 +1,5 @@
+engel_kacici:
+  ros__parameters:
+    ileri_hiz: 0.22
+    donus_hizi: 1.0
+    guvenli_mesafe: 0.42
